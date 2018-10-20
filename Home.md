@@ -13,4 +13,10 @@ https://race-briggs.github.io/gaming-content-search-app/
 
 ### Large Screen Screenshot
 
-![Gaming Content Search Large Screenshot](https://github.com/race-briggs/api-hack-capstone-esports/gsa-screenshot.png)
+![Gaming Content Search Large Screenshot](gsa-screenshot.png)
+
+### Mobile Screenshots
+
+![First Mobile Screenshot](gcs-mobile-ss-1.png)
+
+![Second Mobile Screenshot](gcs-mobile-ss-2.png)

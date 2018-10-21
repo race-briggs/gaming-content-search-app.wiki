@@ -15,7 +15,7 @@ https://race-briggs.github.io/gaming-content-search-app/
 
 ***
 
-![Gaming Content Search Large Screenshot](https://github.com/race-briggs/gaming-content-search-app/blob/master/Screenshots/gsa-screenshot.png)
+![Gaming Content Search Large Screenshot](https://github.com/race-briggs/gaming-content-search-app/blob/master/Screenshots/gcs-desktop-ss.png)
 
 ***
 
@@ -25,7 +25,7 @@ https://race-briggs.github.io/gaming-content-search-app/
 
 ***
 
-![Second Mobile Screenshot](https://github.com/race-briggs/gaming-content-search-app/blob/master/Screenshots/gsc-mobile-ss-2.jpg)
+![Second Mobile Screenshot](https://github.com/race-briggs/gaming-content-search-app/blob/master/Screenshots/gcs-mobile-ss-2.jpg)
 
 ***
 
